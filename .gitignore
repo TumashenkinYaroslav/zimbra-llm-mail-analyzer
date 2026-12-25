@@ -1,0 +1,11 @@
+.DS_Store
+Thumbs.db
+*.zip
+*.eml
+*.pptx
+*.log
+.env
+.venv/
+__pycache__/
+data/
+output/
